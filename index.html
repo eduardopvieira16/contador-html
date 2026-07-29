@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Contador interativo desenvolvido com HTML, CSS e JavaScript puro."
+  >
+  <meta name="theme-color" content="#101318">
+
+  <title>Contador Interativo</title>
+
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script defer src="./assets/js/app.js"></script>
+</head>
+<body>
+  <main class="page">
+    <section class="counter" aria-labelledby="counter-title">
+      <div class="counter__decoration" aria-hidden="true">
+        <span class="stripe stripe--top-blue"></span>
+        <span class="stripe stripe--top-dark"></span>
+        <span class="stripe stripe--middle-blue"></span>
+        <span class="stripe stripe--bottom-dark"></span>
+        <span class="stripe stripe--bottom-blue"></span>
+      </div>
+
+      <div class="counter__content">
+        <header class="counter__header">
+          <h1 id="counter-title">CONTADOR INTERATIVO</h1>
+          <p id="counter-description" class="counter__description">
+            Use os botões ou as teclas <strong>↑</strong>, <strong>↓</strong> e <strong>R</strong>.
+          </p>
+        </header>
+
+        <div
+          class="counter__controls"
+          role="group"
+          aria-label="Controles do contador"
+          aria-describedby="counter-description"
+        >
+          <button
+            id="decrement-button"
+            class="counter-button counter-button--round"
+            type="button"
+            aria-label="Diminuir contador em um"
+            aria-keyshortcuts="ArrowDown"
+          >
+            <span aria-hidden="true">−</span>
+          </button>
+
+          <output
+            id="counter-value"
+            class="counter__value"
+            aria-label="Valor atual do contador"
+            aria-live="polite"
+            aria-atomic="true"
+          >0</output>
+
+          <button
+            id="increment-button"
+            class="counter-button counter-button--round"
+            type="button"
+            aria-label="Aumentar contador em um"
+            aria-keyshortcuts="ArrowUp"
+          >
+            <span aria-hidden="true">+</span>
+          </button>
+        </div>
+
+        <button
+          id="reset-button"
+          class="counter-button counter-button--reset"
+          type="button"
+          aria-label="Resetar contador para zero"
+          aria-keyshortcuts="R"
+        >
+          <span aria-hidden="true">↺</span>
+          RESETAR
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div
+    id="security-notice"
+    class="security-notice"
+    role="status"
+    aria-live="polite"
+    hidden
+  >
+    Atalho bloqueado nesta interface.
+  </div>
+
+  <noscript>
+    <p class="noscript-message">
+      O JavaScript precisa estar habilitado para utilizar o contador.
+    </p>
+  </noscript>
+</body>
+</html>
